@@ -20,3 +20,9 @@
 
 <!-- Decisões de modelagem que precisam ser lembradas -->
 <!-- Exemplo: optamos por soft delete em vez de exclusão física -->
+
+### Notas relacionadas
+
+<!-- Wikilinks para a(s) sessão(ões) em que cada decisão foi tomada -->
+<!-- Formato: (decidido em [[YYYY-MM-DD]]) -->
+

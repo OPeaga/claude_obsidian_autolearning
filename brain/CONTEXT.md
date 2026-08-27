@@ -36,3 +36,9 @@ Status: [em desenvolvimento / em produção / em manutenção]
 ## Integrações externas
 
 - [serviço]: [como é usado / endpoint principal]
+
+## Notas relacionadas
+
+<!-- Wikilinks para sessões ou aprendizados que motivaram uma decisão travada -->
+<!-- Exemplo: [[2026-08-23]], [[modelagem]] -->
+

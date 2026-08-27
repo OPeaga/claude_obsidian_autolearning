@@ -1,0 +1,6 @@
+# Pasta de configuração real do Obsidian (gerada ao abrir brain/ como vault)
+.obsidian/
+
+# Bytecode gerado ao importar os hooks Python
+__pycache__/
+*.pyc
